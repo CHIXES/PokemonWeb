@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+ <head>
+  <meta charset="UTF-8">
+  <title>宝可梦图鉴 - 首页</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="favicon.ico">
+ </head>
+ <body>
+  <div class="container">
+   <header>
+	<div class="logo">
+	 <h1>✨ 宝可梦百科</h1>
+	 <p>神奇宝贝图鉴 · 资料库</p>
+	</div>
+	<nav>
+	 <ul>
+	  <li><a href="index.html" class="active">首页</a></li>
+	  <li><a href="type.html">属性相克</a></li>
+	  <li><a href="pokemon.html?id=1">随机详情</a></li>
+	 </ul>
+	</nav>
+   </header>
+   <div class="content">
+	<!-- 轮播图 -->
+	<div class="carousel">
+	 <div class="carousel-slides">
+	  <div class="slide active">
+	   <div class="slide-bg" style="background:#F8D030;">⚡ 皮卡丘</div>
+	  </div>
+	  <div class="slide">
+	   <div class="slide-bg" style="background:#F85888;">🧠 超梦</div>
+	  </div>
+	  <div class="slide">
+	   <div class="slide-bg" style="background:#F08030;">🔥 喷火龙</div>
+	  </div>
+	 </div>
+	 <button class="carousel-btn prev">❮</button>
+	 <button class="carousel-btn next">❯</button>
+	 <div class="carousel-dots">
+	  <span class="dot active"></span><span class="dot"></span><span class="dot"></span>
+	 </div>
+	</div>
+	<div style="margin: 20px 0 10px;">
+	 <input type="text" id="searchInput" placeholder="🔍 搜索宝可梦名称..." style="width: 100%; padding: 10px; font-size: 16px; border: 1px solid #ccc; border-radius: 30px;">
+	</div>
+	<h2>🔥 热门宝可梦</h2>
+	<div id="pokemonGrid" class="card-grid"></div>
+	<h2>🎬 宝可梦宣传片 </h2>
+	<div style="position:relative; padding-bottom:56.25%; height:0; margin-top:20px;">
+	 <iframe style="position:absolute; top:0; left:0; width:100%; height:100%;" src="https://player.bilibili.com/player.html?bvid=BV1AK411C7jj&amp; page=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true">
+			</iframe>
+	</div>
+		   <p>&nbsp;</p>
+	<h2>🎵 宝可梦主题曲</h2>
+	<audio controls style="width:100%; margin:15px 0;">
+	    <source src="audio/未白镇.mp3" type="audio/mpeg">
+	    您的浏览器不支持音频播放。
+	</audio>
+   </div>
+   <footer>
+ 	<p>© <span id="year"></span> 宝可梦百科 | 非官方粉丝站 | 纯本地演示 </p>
+   </footer>
+  </div>
+  <script src="js/main.js"></script>
+ </body>
+</html>

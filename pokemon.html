@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+	<meta charset="UTF-8">
+	<title>宝可梦详情</title>
+	<link rel="stylesheet" href="css/style.css">
+	<link rel="icon" href="favicon.ico">
+</head>
+<body>
+<div class="container">
+	<header>
+		<div class="logo"><h1>✨ 宝可梦百科</h1><p>神奇宝贝图鉴 · 资料库</p></div>
+		<nav>
+			<ul>
+				<li><a href="index.html">首页</a></li>
+				<li><a href="type.html">属性相克</a></li>
+				<li>
+				    <select id="pokemonSelect">
+				        <option value="">跳转到...</option>
+				    </select>
+				</li>
+			</ul>
+		</nav>
+	</header>
+	<div class="content" id="detailContent">加载中...</div>
+	<footer><p>© <span id="year"></span> 宝可梦百科 | 点击卡片返回首页查看更多</p></footer>
+</div>
+<script src="js/main.js"></script>
+<script>
+    // 下拉菜单跳转 #依赖 main.js 中的 pokemonData
+    const select = document.getElementById('pokemonSelect');
+    if (select && typeof pokemonData !== 'undefined') {
+        for (let id in pokemonData) {
+            const p = pokemonData[id];
+            const option = document.createElement('option');
+            option.value = id;
+            option.textContent = `${p.name} (No.${p.nationalNo})`;
+            select.appendChild(option);
+        }
+        select.addEventListener('change', function() {
+            if (this.value) {
+                window.location.href = 'pokemon.html?id=' + this.value;
+            }
+        });
+    }
+</script>
+</body>
+</html>

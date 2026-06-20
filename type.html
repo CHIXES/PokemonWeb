@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-CN">
+ <head>
+  <meta charset="UTF-8">
+  <title>属性相克 - 宝可梦百科</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="favicon.ico">
+ </head>
+ <body>
+  <div class="container">
+   <header>
+	<div class="logo">
+	 <h1>✨ 宝可梦百科</h1>
+	 <p>神奇宝贝图鉴 · 资料库</p>
+	</div>
+	<nav>
+	 <ul>
+	  <li><a href="index.html">首页</a></li>
+	  <li><a href="type.html" class="active">属性相克</a></li>
+	  <li><a href="pokemon.html?id=1">随机详情</a></li>
+	 </ul>
+	</nav>
+   </header>
+   <div class="content">
+	<h2>⚔️ 宝可梦属性克制表（简化）</h2>
+	<table class="type-table">
+	 <thead>
+	  <tr>
+	   <th>攻击\\防御</th>
+	   <th>火</th>
+	   <th>水</th>
+	   <th>草</th>
+	   <th>电</th>
+	   <th>超能力</th>
+	   <th>一般</th>
+	  </tr>
+	 </thead>
+	 <tbody>
+	  <tr>
+	   <td>火</td>
+	   <td>0.5×</td>
+	   <td>0.5×</td>
+	   <td>2×</td>
+	   <td>1×</td>
+	   <td>1×</td>
+	   <td>1×</td>
+	  </tr>
+	  <tr>
+	   <td>水</td>
+	   <td>2×</td>
+	   <td>0.5×</td>
+	   <td>0.5×</td>
+	   <td>1×</td>
+	   <td>1×</td>
+	   <td>1×</td>
+	  </tr>
+	  <tr>
+	   <td>草</td>
+	   <td>0.5×</td>
+	   <td>2×</td>
+	   <td>0.5×</td>
+	   <td>1×</td>
+	   <td>1×</td>
+	   <td>1×</td>
+	  </tr>
+	  <tr>
+	   <td>电</td>
+	   <td>1×</td>
+	   <td>2×</td>
+	   <td>0.5×</td>
+	   <td>0.5×</td>
+	   <td>1×</td>
+	   <td>1×</td>
+	  </tr>
+	  <tr>
+	   <td>超能力</td>
+	   <td>1×</td>
+	   <td>1×</td>
+	   <td>1×</td>
+	   <td>1×</td>
+	   <td>0.5×</td>
+	   <td>1×</td>
+	  </tr>
+	 </tbody>
+	</table>
+	<h2>💬 留言给宝可梦百科</h2>
+	<form id="messageForm">
+	 <div class="form-group">
+	  <label>昵称 *</label><input type="text" id="name" required>
+	 </div>
+	 <div class="form-group">
+	  <label>你的留言 *</label><textarea id="message" rows="4" required></textarea>
+	 </div>
+	 <div class="form-group">
+	  <label>你最喜欢的宝可梦</label><select><option>妙蛙种子</option><option>小火龙</option><option>杰尼龟</option><option>皮卡丘</option></select>
+	 </div>
+	 <button type="submit">提交留言</button>
+	</form>
+	<div id="messageList" style="margin-top: 30px;">
+	 <h3>📝 历史留言</h3>
+	 <div id="messagesContainer" style="background: #f9f9f9; padding: 15px; border-radius: 8px; max-height: 300px; overflow-y: auto;"></div>
+	</div>
+   </div>
+   <footer>
+	<p>© <span id="year"></span> 宝可梦百科 | 所有数据仅作学习展示</p>
+   </footer>
+  </div>
+  <script src="js/main.js"></script>
+ </body>
+</html>
